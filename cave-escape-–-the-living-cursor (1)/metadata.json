@@ -1,0 +1,6 @@
+{
+  "name": "Cave Escape – The Living Cursor",
+  "description": "A 3D endless survival arcade game starring a living animated mouse cursor navigating Crystal, Jungle, Lava, and Ice caves.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
